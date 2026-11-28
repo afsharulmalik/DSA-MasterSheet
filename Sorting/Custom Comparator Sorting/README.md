@@ -6,7 +6,7 @@ This section covers custom comparator-based sorting techniques used to arrange e
 
 ### 1. Custom Comparator Sorting
 
-- [ ] Sort Elements by Decreasing Frequency
+- [x] Sort Elements by Decreasing Frequency
 - [ ] Reorder Data in Log Files
 
 ## Topics Covered
