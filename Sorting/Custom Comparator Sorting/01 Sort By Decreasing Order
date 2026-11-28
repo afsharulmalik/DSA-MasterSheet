@@ -1,0 +1,25 @@
+class Solution {
+    public ArrayList<Integer> sortByFreq(int arr[]){
+        HashMap<Integer, Integer> count = new HashMap<>();
+        for(int ele : arr){
+            count.put(ele, count.getOrDefault(ele,0)+1); // ye kitni baar repeat hua hai woh store karega
+        }
+        ArrayList<Integer> ans = new ArrayList<>();
+        for(int ele : arr){
+            ans.add(ele);
+        }
+        // conceptual
+        ans.sort((a, b) -> {
+            int cmp = count.get(b).compareTo(count.get(a));
+            if (cmp != 0) {
+                return cmp;
+            }
+            return Integer.compare(a,b);
+        });
+        return ans;
+    }
+}
+
+
+
+Problem Link : https://www.geeksforgeeks.org/problems/sorting-elements-of-an-array-by-frequency-1587115621/1
