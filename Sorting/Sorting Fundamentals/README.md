@@ -6,10 +6,10 @@ This section covers the fundamentals of sorting algorithms, searching techniques
 
 ### 1. Sorting Fundamentals
 
-- [ ] Linear Search
-- [ ] Sort an Array
-- [ ] Sort Array By Parity
-- [ ] Maximum Gap
+- [x] Linear Search
+- [x] Sort an Array
+- [x] Sort Array By Parity
+- [x] Maximum Gap
 
 ## Topics Covered
 
